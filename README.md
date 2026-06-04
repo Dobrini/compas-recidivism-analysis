@@ -53,7 +53,7 @@ Recidivism rate increases steadily across prior offense brackets, rising from 28
 
 ## **Notebook Overview**
 
-The analysis is contained in a single Jupyter notebook (*compas-analysis.ipynb*) organized into five sections: exploratory data analysis, preprocessing, classification modeling, fairness analysis, and behavioral analysis. All figures are saved to *data/processed/* and the notebook is designed to run top-to-bottom without modification.
+The analysis is contained in a single Jupyter notebook (*compas_analysis.ipynb*) organized into five sections: exploratory data analysis, preprocessing, classification modeling, fairness analysis, and behavioral analysis. All figures are saved to *data/processed/* and the notebook is designed to run top-to-bottom without modification.
 
 ---
 
